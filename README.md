@@ -10,6 +10,8 @@ My solutions to [Advent of Code](https://adventofcode.com) 2026, in Python.
 | 4 | [2026/day04](2026/day04/main.py) |
 | 5 | [2026/day05](2026/day05/main.py) |
 | 6 | [2026/day06](2026/day06/main.py) |
+| 7 | [2026/day07](2026/day07/main.py) |
+| 8 | [2026/day08](2026/day08) (Jupyter notebooks, one per part) |
 
 ## Running a day
 
